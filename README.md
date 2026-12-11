@@ -28,4 +28,4 @@ Open `index.html` in a current web browser. Keep the `css`, `pages`, `images`, a
 
 ## Sources and image-credit note
 
-Research references are linked on the relevant pages and listed in the Design Notes. The seven historical image files were included in the supplied project archive, but the archive did not contain their original creator or source information. Confirm and add the original image credits before final submission; do not present unknown sources as your own work.
+Research references are linked on the relevant pages and listed in the Design Notes. 
